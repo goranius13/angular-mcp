@@ -1,0 +1,15 @@
+# Recommended LLMs and Integration Notes (from Angular 'Develop with AI')
+
+- Genkit — model-agnostic toolkit (server-side). Works with Google, OpenAI, Anthropic, Ollama, etc.
+- Firebase AI Logic — secure client-side API for models (suitable for in-browser features without exposing secrets).
+- Gemini API — Google models supporting audio, image, video and text (use via server-side calls or secure tooling).
+
+Other providers mentioned / compatible:
+- OpenAI
+- Anthropic
+- Ollama
+
+Usage notes:
+- Do not store API keys in client code or committed files.
+- For server-side model calls prefer environment variables or a secret manager.
+- Use Genkit when you want portability across model providers.
