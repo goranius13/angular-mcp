@@ -42,4 +42,8 @@ export class TodoService {
   remove(id: string): void {
     this._todos.update((list) => list.filter((t) => t.id !== id));
   }
+
+  getTodoById(id: string): Todo | undefined {
+    return this._todos().find((t) => t.id === id);
+  }
 }
